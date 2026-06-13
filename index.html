@@ -394,6 +394,68 @@
     }
     .work-type { font-size: 0.73rem; color: var(--cream-muted); }
 
+    /* ── GALLERY (Vol.1–6) ───────────────────────── */
+    .gallery-section-label {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.58rem;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      margin: 4rem 0 2rem;
+      opacity: 0.8;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 0;
+    }
+    .gallery-card {
+      display: block;
+      text-decoration: none;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface2);
+      transition: border-color 0.25s, transform 0.25s;
+    }
+    .gallery-card:hover {
+      border-color: var(--gold);
+      transform: scale(1.03);
+      z-index: 1;
+    }
+    .gallery-img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .gallery-card:hover .gallery-img {
+      transform: scale(1.06);
+    }
+    .gallery-info {
+      padding: 0.9rem 1rem 1rem;
+    }
+    .gallery-vol {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.58rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 0.3rem;
+    }
+    .gallery-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.92rem;
+      color: var(--white);
+      line-height: 1.45;
+    }
+    @media (max-width: 900px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+    }
+
     /* ── FOLLOW ──────────────────────────────────── */
     #follow {
       text-align: center;
@@ -636,6 +698,55 @@
     <div class="section-divider reveal"></div>
     <p class="reveal" style="color:var(--cream-muted);font-size:0.9rem;">深夜のカフェから生まれた、癒しのBossa Nova作品集</p>
 
+    <!-- Vol.1–6 Gallery -->
+    <p class="gallery-section-label reveal">— VOL.1–6 —</p>
+    <div class="gallery-grid">
+      <a href="https://open.spotify.com/intl-ja/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener" class="gallery-card reveal">
+        <img class="gallery-img" src="images/vol01.jpg" alt="カフェミュージックボサノバ Vol.1 心を整える勉強時間">
+        <div class="gallery-info">
+          <p class="gallery-vol">VOL.1</p>
+          <p class="gallery-title">心を整える勉強時間</p>
+        </div>
+      </a>
+      <a href="https://open.spotify.com/intl-ja/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener" class="gallery-card reveal">
+        <img class="gallery-img" src="images/vol02.jpg" alt="カフェミュージックボサノバ Vol.2 癒し・リラックス・作業用">
+        <div class="gallery-info">
+          <p class="gallery-vol">VOL.2</p>
+          <p class="gallery-title">癒し・リラックス・作業用</p>
+        </div>
+      </a>
+      <a href="https://open.spotify.com/intl-ja/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener" class="gallery-card reveal">
+        <img class="gallery-img" src="images/vol03.jpg" alt="カフェミュージックボサノバ Vol.3 カフェで集中できる時間">
+        <div class="gallery-info">
+          <p class="gallery-vol">VOL.3</p>
+          <p class="gallery-title">カフェで集中できる時間</p>
+        </div>
+      </a>
+      <a href="https://open.spotify.com/intl-ja/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener" class="gallery-card reveal">
+        <img class="gallery-img" src="images/vol04.jpg" alt="カフェミュージックボサノバ Vol.4 やさしく寄り添う勉強のひととき">
+        <div class="gallery-info">
+          <p class="gallery-vol">VOL.4</p>
+          <p class="gallery-title">やさしく寄り添う勉強のひととき</p>
+        </div>
+      </a>
+      <a href="https://open.spotify.com/intl-ja/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener" class="gallery-card reveal">
+        <img class="gallery-img" src="images/vol05.jpg" alt="カフェミュージックボサノバ Vol.5 心ほどける癒しのカフェ時間">
+        <div class="gallery-info">
+          <p class="gallery-vol">VOL.5</p>
+          <p class="gallery-title">心ほどける癒しのカフェ時間</p>
+        </div>
+      </a>
+      <a href="https://open.spotify.com/intl-ja/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener" class="gallery-card reveal">
+        <img class="gallery-img" src="images/vol06.jpg" alt="カフェミュージックボサノバ Vol.6 朝の作業用 やさしい癒しのカフェ時間">
+        <div class="gallery-info">
+          <p class="gallery-vol">VOL.6</p>
+          <p class="gallery-title">朝の作業用 やさしい癒しのカフェ時間</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Vol.7–10 existing grid -->
+    <p class="gallery-section-label reveal" style="margin-top:3.5rem;">— VOL.7–10 —</p>
     <div class="works-grid">
       <a href="https://open.spotify.com/intl-ja/album/46OWczdsSCXIc8DJcU3Rt4?si=xG2pX4AoQQ-w9H5L5dGpqg" target="_blank" rel="noopener" class="work-card reveal" style="text-decoration:none;">
         <div class="work-art">
